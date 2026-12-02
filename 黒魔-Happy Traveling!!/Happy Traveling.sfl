@@ -1,4 +1,4 @@
-meta("Happy Traveling!!","Happy Traveling.ogg",236,1)
+meta("Happy Traveling!!","Happy Traveling.ogg",236)
 artist("黒魔")
 demostart(90.5)
 demoend(105.75)
