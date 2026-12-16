@@ -1,4 +1,4 @@
-meta("花天月地 ~ Flowers Blooming In Moonlight",花天月地 ~ Flowers Blooming In Moonlight.ogg,180)
+meta("花天月地 ~ Flowers Blooming In Moonlight","花天月地 ~ Flowers Blooming In Moonlight.ogg",180,20)
 artist("Zuxin with IanMirror")
 genre("inst")
 demostart(86.317)

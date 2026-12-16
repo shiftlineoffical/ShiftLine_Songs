@@ -1,4 +1,4 @@
-meta("水底ノ夢",水底ノ夢.ogg,200)
+meta("水底ノ夢","水底ノ夢.ogg",200,4)
 artist("LUNAR@るなP")
 genre("inst")
 demostart(60.014)

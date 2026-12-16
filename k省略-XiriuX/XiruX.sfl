@@ -1,4 +1,4 @@
-meta("XiruX","XiruX.ogg",180)
+meta("XiruX","XiruX.ogg",180,1)
 artist("k省略")
 demostart(54.380)
 demoend(65.434)
